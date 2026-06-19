@@ -1,36 +1,89 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# RefundPilot AI
 
-## Getting Started
+RefundPilot AI is an AI-powered customer support agent built with Next.js that automates e-commerce refund decisions using customer lookup, refund policy validation, and AI-generated responses.
 
-First, run the development server:
+## Features
+
+* AI Customer Support Agent
+* Customer CRM Database (15 Customer Profiles)
+* Refund Policy Validation Engine
+* AI-Generated Customer Responses
+* Chat-Based User Interface
+* Admin Dashboard
+* Live Agent Reasoning Logs
+* Audit Trail for Decisions
+
+## Tech Stack
+
+* Next.js 16
+* TypeScript
+* Tailwind CSS
+* Google Gemini API
+* REST API Routes
+
+## Agent Workflow
+
+Customer Request
+↓
+findCustomer()
+↓
+validateRefund()
+↓
+Policy Decision
+↓
+AI Response Generation
+↓
+Customer Response
+
+## Refund Rules
+
+* Refund allowed within 30 days
+* Order must exist in CRM
+* Digital products are non-refundable
+* Damaged products are not eligible
+
+## Demo Orders
+
+### Approved
+
+ORD001
+
+### Denied - Digital Product
+
+ORD003
+
+### Denied - Older Than 30 Days
+
+ORD007
+
+### Invalid Order
+
+ORD999
+
+## Admin Dashboard
+
+The dashboard provides:
+
+* Refund Analytics
+* Agent Status Monitoring
+* Live Reasoning Logs
+* Refund Policy Reference
+
+## Running Locally
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+http://localhost:3000
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Assignment Highlights
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+* Tool-based refund validation
+* AI customer communication
+* Reasoning transparency
+* Admin monitoring interface
+* End-to-end refund workflow automation
